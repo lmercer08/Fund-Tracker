@@ -1,122 +1,122 @@
 {
-  "updated": "2026-11-28 04:27 UTC",
+  "updated": "2026-12-01 11:24 UTC",
   "funds": [
     {
       "ticker": "IVV",
       "name": "iShares Core S&P 500 ETF",
       "url": "https://www.morningstar.com/etfs/arcx/ivv/quote",
-      "day": 1.65,
-      "week": 5.51,
-      "month": -5.64,
-      "year": 8.42
+      "day": 0.46,
+      "week": 1.35,
+      "month": -3.15,
+      "year": 8.31
     },
     {
       "ticker": "MFEIX",
       "name": "MFS Growth I",
       "url": "https://www.morningstar.com/funds/xnas/mfeix/quote",
-      "day": 1.95,
-      "week": 6.44,
-      "month": -9.97,
-      "year": -6.58
+      "day": 1.78,
+      "week": 1.18,
+      "month": -4.51,
+      "year": -5.45
     },
     {
       "ticker": "PMYYX",
       "name": "Putnam Core Equity Fund Y",
       "url": "https://www.morningstar.com/funds/xnas/pmyyx/quote",
-      "day": 1.51,
-      "week": 5.54,
-      "month": -4.65,
-      "year": 6.29
+      "day": 0.48,
+      "week": 1.46,
+      "month": -2.47,
+      "year": 6.3
     },
     {
       "ticker": "MGK",
       "name": "Vanguard Mega Cap Growth ETF",
       "url": "https://www.morningstar.com/etfs/arcx/mgk/quote",
-      "day": 2.19,
-      "week": 6.86,
-      "month": -9.73,
-      "year": -0.21
+      "day": 1.39,
+      "week": 1.25,
+      "month": -4.19,
+      "year": 0.79
     },
     {
       "ticker": "FAGCX",
       "name": "Fidelity Advisor Growth Opps I",
       "url": "https://www.morningstar.com/funds/xnas/fagcx/quote",
-      "day": 2.58,
-      "week": 7.68,
-      "month": -11.38,
-      "year": -0.59
+      "day": 2.64,
+      "week": 1.85,
+      "month": -4.23,
+      "year": 1.37
     },
     {
       "ticker": "PRJZX",
       "name": "PGIM Jennison Global Opportunities Z",
       "url": "https://www.morningstar.com/funds/xnas/prjzx/quote",
-      "day": 2.07,
-      "week": 5.68,
-      "month": -9.3,
-      "year": -16.98
+      "day": 1.5,
+      "week": 2.13,
+      "month": -4.61,
+      "year": -16.18
     },
     {
       "ticker": "HACAX",
       "name": "Harbor Capital Appreciation Instl",
       "url": "https://www.morningstar.com/funds/xnas/hacax/quote",
-      "day": 2.08,
-      "week": 5.91,
-      "month": -8.31,
-      "year": 0.27
+      "day": 1.44,
+      "week": 2.03,
+      "month": -3.69,
+      "year": 1.18
     },
     {
       "ticker": "TRBCX",
       "name": "T. Rowe Price Blue Chip Growth",
       "url": "https://www.morningstar.com/funds/xnas/trbcx/quote",
-      "day": 2.34,
-      "week": 6.78,
-      "month": -10.39,
-      "year": -8.65
+      "day": 1.9,
+      "week": 0.96,
+      "month": -5.14,
+      "year": -7.38
     },
     {
       "ticker": "VADDX",
       "name": "Invesco Equally-Wtd S&P 500 Y",
       "url": "https://www.morningstar.com/funds/xnas/vaddx/quote",
-      "day": 1.18,
-      "week": 5.22,
-      "month": 0.38,
-      "year": 16.33
+      "day": -0.22,
+      "week": 2.33,
+      "month": -0.27,
+      "year": 15.46
     },
     {
       "ticker": "GTDYX",
       "name": "Invesco Emerging Markets ex-China Y",
       "url": "https://www.morningstar.com/funds/xnas/gtdyx/quote",
-      "day": 3.0,
-      "week": 7.95,
-      "month": -9.74,
-      "year": 28.31
+      "day": 3.63,
+      "week": 4.71,
+      "month": -1.64,
+      "year": 33.17
     },
     {
       "ticker": "PEIYX",
       "name": "Putnam Large Cap Value Y",
       "url": "https://www.morningstar.com/funds/xnas/peiyx/quote",
-      "day": 1.02,
-      "week": 4.04,
-      "month": -1.26,
-      "year": 19.14
+      "day": -0.26,
+      "week": 1.71,
+      "month": -1.97,
+      "year": 18.15
     },
     {
       "ticker": "DPDFX",
       "name": "Nomura Diversified Income A",
       "url": "https://www.morningstar.com/funds/xnas/dpdfx/quote",
-      "day": -0.13,
-      "week": 0.14,
-      "month": 0.69,
-      "year": -1.12
+      "day": 0.0,
+      "week": 0.0,
+      "month": -0.27,
+      "year": -1.39
     },
     {
       "ticker": "PADZX",
       "name": "PGIM Absolute Return Bond Z",
       "url": "https://www.morningstar.com/funds/xnas/padzx/quote",
-      "day": 0.22,
-      "week": 0.22,
-      "month": 0.08,
-      "year": 3.8
+      "day": 0.0,
+      "week": 0.11,
+      "month": -0.33,
+      "year": 3.34
     },
     {
       "ticker": "BSIIX",
@@ -124,17 +124,17 @@
       "url": "https://www.morningstar.com/funds/xnas/bsiix/quote",
       "day": 0.11,
       "week": 0.21,
-      "month": -0.01,
-      "year": 1.42
+      "month": -0.32,
+      "year": 1.12
     },
     {
       "ticker": "RETSX",
       "name": "Russell Tax-Managed US Large Cap S",
       "url": "https://www.morningstar.com/funds/xnas/retsx/quote",
-      "day": 1.49,
-      "week": 5.61,
-      "month": -5.47,
-      "year": 7.52
+      "day": 0.67,
+      "week": 1.64,
+      "month": -2.87,
+      "year": 7.73
     }
   ]
 }
