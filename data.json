@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-15 16:21 UTC",
+  "updated": "2026-12-16 10:01 UTC",
   "funds": [
     {
       "ticker": "IVV",
       "name": "iShares Core S&P 500 ETF",
       "url": "https://www.morningstar.com/etfs/arcx/ivv/quote",
-      "day": -0.69,
-      "week": -4.38,
-      "month": -8.17,
-      "year": 2.89
+      "day": -1.12,
+      "week": -3.29,
+      "month": -7.54,
+      "year": 3.45
     },
     {
       "ticker": "MFEIX",
@@ -32,10 +32,10 @@
       "ticker": "MGK",
       "name": "Vanguard Mega Cap Growth ETF",
       "url": "https://www.morningstar.com/etfs/arcx/mgk/quote",
-      "day": 0.28,
-      "week": -3.45,
-      "month": -8.23,
-      "year": -3.13
+      "day": -1.32,
+      "week": -2.79,
+      "month": -8.49,
+      "year": -3.85
     },
     {
       "ticker": "FAGCX",
