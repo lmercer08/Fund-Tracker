@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 03:38 UTC",
+  "updated": "2026-12-23 03:00 UTC",
   "funds": [
     {
       "ticker": "IVV",
@@ -113,10 +113,10 @@
       "ticker": "PADZX",
       "name": "PGIM Absolute Return Bond Z",
       "url": "https://www.morningstar.com/funds/xnas/padzx/quote",
-      "day": 0.11,
-      "week": -0.44,
-      "month": 0.22,
-      "year": 3.34
+      "day": 0.0,
+      "week": -0.55,
+      "month": 0.11,
+      "year": 3.23
     },
     {
       "ticker": "BSIIX",
